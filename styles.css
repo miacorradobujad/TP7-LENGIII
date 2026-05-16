@@ -1,0 +1,135 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+body {
+    background: #f7eef5;
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    min-height: 100vh;
+}
+
+header {
+    padding-top: 40px;
+}
+
+header h1 {
+    color: #d63384;
+    font-size: 60px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-shadow: 3px 3px 8px rgba(214, 51, 132, 0.2);
+}
+
+header p {
+    color: #777;
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+.buscador {
+    max-width: 650px;
+}
+
+.form-control {
+    height: 60px;
+    font-size: 20px;
+    border-radius: 12px 0 0 12px;
+}
+
+.btn-buscar {
+    background-color: #d63384;
+    color: white;
+    border: none;
+    padding: 0 30px;
+    font-size: 22px;
+    font-weight: 600;
+    border-radius: 0 12px 12px 0;
+    transition: 0.3s;
+}
+
+.btn-buscar:hover {
+    background-color: #bb2d73;
+    color: white;
+}
+
+.ayuda {
+    text-align: center;
+    color: #888;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.card-personaje {
+    width: 380px;
+    background-color: white;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.card-personaje:hover {
+    transform: translateY(-5px);
+}
+
+.card-personaje img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 25px;
+}
+
+.card-body h2 {
+    color: #d63384;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.estado {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 30px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.alive {
+    background-color: #28a745;
+}
+
+.dead {
+    background-color: #dc3545;
+}
+
+.unknown {
+    background-color: gray;
+}
+
+.info {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.info span {
+    font-weight: 700;
+}
+
+.mensaje {
+    text-align: center;
+    font-size: 24px;
+    color: #666;
+    margin-top: 30px;
+    font-weight: 600;
+}
+
+footer {
+    color: #999;
+    font-size: 14px;
+}
